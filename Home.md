@@ -3,6 +3,9 @@ Welcome to the Wiki wiki!
 
 ![](http://img01.sogoucdn.com/app/a/100520093/e18d20c94006dfe0-2857e2f09ca9e0a0-21ad36e6d149519bff11dc6a17f21715.jpg)
 
+1. [home](https://github.com/itgoyo/Wiki/wiki/Home/)
+2. [demo1](https://github.com/itgoyo/Wiki/wiki/Demo1/)
+
 ```
 //进入课堂
     class EnterEClassListener implements View.OnClickListener {
